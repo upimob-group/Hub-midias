@@ -34,3 +34,9 @@ Link direto de cada arquivo: `https://raw.githubusercontent.com/upimob-group/hub
 | junior-fala-obra-terreno-oculos.mp4 | 28,8 s | Fala na obra/terreno, óculos | Construtoras, lançamentos, terrenos |
 
 Os vídeos de fala precisam de transcrição antes do uso. Só use falas que o Júnior aprovar, e não invente nada atribuído a ele.
+
+## Fotos novas (04/12/2026, enviadas pela Luzi)
+- `fotos/junior-parede-azul-camisa-grafite.jpg`: camisa grafite, parede azul, olhar lateral. Capas e autoridade (usada na capa do carrossel "Dezembro não é mês de desacelerar").
+- `fotos/junior-escritorio-mesa-notebook.jpg`: na mesa do escritório, polo verde, notebook. Gestão e bastidores (usada na tela da frase do mesmo carrossel). Atenção: garrafa na estante ao fundo.
+- `fotos/junior-casual-lounge-poltrona.jpg`: lounge à noite, sentado na poltrona. Informal: stories e perfil pessoal.
+- `fotos/junior-evento-mrv-melhores-do-ano.jpg`: evento "Melhores do Ano" da MRV. Mostra a marca da construtora: só UP e perfil do Júnior, nunca HUB.
