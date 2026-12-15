@@ -40,3 +40,7 @@ Os vídeos de fala precisam de transcrição antes do uso. Só use falas que o J
 - `fotos/junior-escritorio-mesa-notebook.jpg`: na mesa do escritório, polo verde, notebook. Gestão e bastidores (usada na tela da frase do mesmo carrossel). Atenção: garrafa na estante ao fundo.
 - `fotos/junior-casual-lounge-poltrona.jpg`: lounge à noite, sentado na poltrona. Informal: stories e perfil pessoal.
 - `fotos/junior-evento-mrv-melhores-do-ano.jpg`: evento "Melhores do Ano" da MRV. Mostra a marca da construtora: só UP e perfil do Júnior, nunca HUB.
+
+## Fotos novas (15/12/2026, enviadas pela Luzi)
+- `fotos/junior-escritorio-janela-camiseta-preta.jpg`: camiseta preta, de pé junto à janela, olhar para fora, plantas ao fundo. Sem marca no quadro: serve para UP, HUB e perfil pessoal. Indicada para capas, "visão de futuro" e posts do HUB.
+- `fotos/junior-escritorio-perfil-camiseta-preta.jpg`: mesma sessão, de perfil, mãos no bolso, parede de cimento queimado. Sem marca: UP, HUB e perfil. Indicada para teaser, citação e espaço livre de texto à direita.
