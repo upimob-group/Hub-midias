@@ -44,3 +44,6 @@ Os vídeos de fala precisam de transcrição antes do uso. Só use falas que o J
 ## Fotos novas (15/12/2026, enviadas pela Luzi)
 - `fotos/junior-escritorio-janela-camiseta-preta.jpg`: camiseta preta, de pé junto à janela, olhar para fora, plantas ao fundo. Sem marca no quadro: serve para UP, HUB e perfil pessoal. Indicada para capas, "visão de futuro" e posts do HUB.
 - `fotos/junior-escritorio-perfil-camiseta-preta.jpg`: mesma sessão, de perfil, mãos no bolso, parede de cimento queimado. Sem marca: UP, HUB e perfil. Indicada para teaser, citação e espaço livre de texto à direita.
+
+## Foto nova (19/12/2026, enviada pela Luzi)
+- `fotos/junior-escritorio-cadeira-camiseta-preta.jpg`: mesma sessão da camiseta preta, sentado na cadeira do escritório, pernas cruzadas, celular na mão, olhar para a frente. Sem marca no quadro: UP, HUB e perfil pessoal. Indicada para posts de opinião, "o CEO explica" e bastidores.
